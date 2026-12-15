@@ -11,13 +11,13 @@
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://twitter.com/sancaraballo">
-<img align="left" alt="Santiago Caraballo Twitter" width="22px" src="https://icongr.am/fontawesome/twitter.svg?size=128&color=70c8ff" />
+<img align="left" alt="Santiago Caraballo Twitter" width="22px" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/X_logo_2023.svg/330px-X_logo_2023.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail?size=128&color=70c8ff" />
 </a>
 <a href="https://linkedin.com/in/santicaraballo">
-<img align="left" alt="Santiago Caraballo LinkedIN" width="22px" src="https://icongr.am/fontawesome/linkedin.svg?size=128&color=70c8ff" />
+<img align="left" alt="Santiago Caraballo LinkedIN" width="22px" src="https://img.magnific.com/premium-vector/linkedin-logo-icon-professional-networking_678821-855.jpg?semt=ais_hybrid&w=740&q=80?size=128&color=70c8ff" />
 </a>
 <a href="https://www.instagram.com/sancaraballo/">
-<img align="left" alt="Santiago Caraballo Instagram" width="22px" src="https://icongr.am/fontawesome/instagram.svg?size=128&color=70c8ff" />
+<img align="left" alt="Santiago Caraballo Instagram" width="22px" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Instagram_icon.png/960px-Instagram_icon.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail?size=128&color=70c8ff" />
 </a>
 
 <br />
